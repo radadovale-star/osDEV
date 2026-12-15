@@ -117,7 +117,7 @@ def main():
                 c.limpar()
                 abrir = "versao.txt"
                 try:
-                    baixar("https://raw.githubusercontent.com/radadovale-star/osDEV/refs/heads/main/versao.txt", SAVE_DIR)
+                    baixar("https://raw.githubusercontent.com/radadovale-star/Servidor-osDEV/refs/heads/main/versao.txt", SAVE_DIR)
                 except Exception as e:
                     print(f"Verfique sua conexão com a internet, Erro do osdev: {e}")
                     c.tempo(4)

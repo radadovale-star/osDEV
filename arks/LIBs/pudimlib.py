@@ -6,7 +6,7 @@ import time
 import urllib.request
 import sys
 from pathlib import Path
-versao_atual = "Golden Gate 1.3"
+versao_atual = "Golden Gate 1.5"
 arquivo = "usuario.json"
 seta = "osdev:~$ "
 setaW = "READ-osdev:~$ "
